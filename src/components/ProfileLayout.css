@@ -1,0 +1,114 @@
+.profile-page {
+    position: relatibve;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #a5b68d;
+    transition: transform 0.2s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-page:hover {
+    transform: translateY(-5px);
+}
+
+.profile-picture {
+    position: relative;
+    aspect-ratio: 4/2;
+    width: 100%;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* .profile-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear gradient(
+        to bottom,
+        rgba(0,0,0,0.1),
+        rgba(0,0,0,0.8)
+    );
+    opacity: 0;
+    transition: opacity 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding:1rem;
+}
+
+profile-page:hover .profile-overlay{
+    opacity: 1;
+} */
+
+/* .showMore {
+    position: clip ;
+    color: rgb(2, 40, 22);
+    font-size: 1.5rem;
+    padding: 0.75rem;
+    background-color: #ede8dc;
+    border-radius: %; */
+    /* width: 70px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    /* transition: background-color 0.2s;
+    max-width: 1280px;
+} */
+/* .messages {
+    position: centered;
+    bottom: left;
+    color: rgb(2, 40, 22);
+    font-size: 1.5rem;
+    padding: 0.75rem;
+    background-color: #ede8dc; */
+    /* border-radius: %; */
+    /* width: 70px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    max-width: 1280px;
+}
+.edit {
+    position: absolute;
+    bottom: center;
+    color: rgb(2, 40, 22);
+    font-size: 1.5rem;
+    padding: 0.75rem;
+    background-color: #ede8dc;
+    /* border-radius: %; */
+    /* width: 70px; */
+    /* height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    max-width: 1280px;
+} */
+
+/* .findARoomate {
+    position: absolute;
+    bottom: center;
+    color: rgb(2, 40, 22);
+    font-size: 1.5rem;
+    padding: 0.75rem;
+    background-color: #ede8dc; */
+    /* border-radius: %; */
+    /* width: 70px; */
+    /* height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    max-width: 1280px;
+} */
